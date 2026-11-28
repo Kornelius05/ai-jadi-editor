@@ -1,0 +1,5 @@
+{
+  "latar": ["ISI warna latar atas, mis. #F3EFE6", "ISI warna latar bawah, mis. #E3DDD0"],
+  "aksen": "ISI satu warna aksen, mis. #E8572A",
+  "huruf": "ISI path berkas huruf .ttf/.otf, atau tulis null untuk huruf bawaan"
+}

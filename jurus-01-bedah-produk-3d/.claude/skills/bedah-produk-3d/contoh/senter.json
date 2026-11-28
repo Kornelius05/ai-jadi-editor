@@ -1,0 +1,34 @@
+{
+  "judul": "Senter LED isi ulang",
+  "gaya": {"latar": ["#F3EFE6", "#E3DDD0"], "aksen": "#E8572A", "garis": "#23262B", "huruf": null},
+  "kamera": {"arah": 40, "tinggi": 28, "putar": 18},
+  "bagian": [
+    {"id": "badan", "label": "", "warna": "#3A3F47", "langkah": 0, "lepas": [0, 0, 0],
+     "bentuk": [
+       {"jenis": "silinder", "jari": 13, "tinggi": 100, "pusat": [0, 0, -10]},
+       {"jenis": "silinder", "jari": 13.6, "tinggi": 6, "pusat": [0, 0, -30], "warna": "#2A2E34"}
+     ]},
+    {"id": "kepala", "label": "Kepala + kaca", "warna": "#4A505A", "langkah": 1, "lepas": [0, 0, 95],
+     "bentuk": [
+       {"jenis": "putaran", "profil": [[13, 40], [13, 48], [19, 62], [19, 72]]},
+       {"jenis": "silinder", "jari": 17.5, "tinggi": 1.5, "pusat": [0, 0, 72.6], "warna": "#BFE3F2", "tembus": 0.35, "kilap": 0.9}
+     ]},
+    {"id": "reflektor", "label": "Reflektor", "warna": "#D9DDE2", "langkah": 2, "lepas": [0, 0, 62], "kilap": 0.9,
+     "bentuk": [{"jenis": "putaran", "profil": [[3, 52], [16, 69], [16, 70], [3, 53]]}]},
+    {"id": "led", "label": "LED", "warna": "#2F7D4F", "langkah": 3, "lepas": [0, 0, 34],
+     "bentuk": [
+       {"jenis": "silinder", "jari": 10, "tinggi": 1.6, "pusat": [0, 0, 49]},
+       {"jenis": "kotak", "ukuran": [5, 5, 2], "pusat": [0, 0, 50.8], "warna": "#F6D75A", "sudut": 0.6}
+     ]},
+    {"id": "baterai", "label": "Baterai", "warna": "#2E6FD8", "langkah": 4, "lepas": [-48, 0, 10],
+     "bentuk": [
+       {"jenis": "silinder", "jari": 9, "tinggi": 65, "pusat": [0, 0, 5]},
+       {"jenis": "silinder", "jari": 3, "tinggi": 2, "pusat": [0, 0, 38.5], "warna": "#C8CCD2"}
+     ]},
+    {"id": "tutup", "label": "Tombol belakang", "warna": "#4A505A", "langkah": 5, "lepas": [0, 0, -40],
+     "bentuk": [
+       {"jenis": "putaran", "profil": [[0, -72], [12.5, -72], [13.4, -70], [13.4, -60], [0, -60]]},
+       {"jenis": "silinder", "jari": 6, "tinggi": 3, "pusat": [0, 0, -73.5], "warna": "#1F2226", "kilap": 0.05}
+     ]}
+  ]
+}
