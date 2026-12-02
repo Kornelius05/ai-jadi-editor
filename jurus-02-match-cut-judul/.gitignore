@@ -1,0 +1,6 @@
+hasil/
+__pycache__/
+.venv/
+.DS_Store
+screenshot/*
+!screenshot/.gitkeep

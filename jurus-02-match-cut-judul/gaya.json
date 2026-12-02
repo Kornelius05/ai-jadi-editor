@@ -1,0 +1,12 @@
+{
+  "_catatan": "Boleh diubah. Warna pakai kode hex. pendaratan_dtk = detik kata berhenti dan dikunci; samakan dengan detik kata kunci diucapkan di narasimu.",
+  "latar": "#0F1012",
+  "stabilo": "#FFE14D",
+  "aksen": "#FFE14D",
+  "bingkai": "#FFFFFF",
+  "pendaratan_dtk": 3.0,
+  "tahan_dtk": 0.6,
+  "tinggi_kata_px": 110,
+  "dorong_akhir": 1.06,
+  "bunyi": true
+}

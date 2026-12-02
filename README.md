@@ -8,6 +8,7 @@ Bukan template: tiap jurus mewajibkan kamu mengisi warna dan huruf sendiri, dan 
 | Jurus | Isi | Folder |
 |---|---|---|
 | #1 | Bedah produk 3D: benda terbelah jadi bagian berlabel, lalu menyatu lagi | [`jurus-01-bedah-produk-3d`](jurus-01-bedah-produk-3d/) |
+| #2 | Match cut judul: judul berita gonta-ganti cepat, satu kata yang sama terkunci di tengah dan distabilo (khusus Mac) | [`jurus-02-match-cut-judul`](jurus-02-match-cut-judul/) |
 
 ## Cara pakai singkat
 1. Unduh repo ini (tombol **Code → Download ZIP**) atau `git clone`.
