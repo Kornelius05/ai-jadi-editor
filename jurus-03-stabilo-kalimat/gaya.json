@@ -1,0 +1,12 @@
+{
+  "_catatan": "Boleh diubah. Warna pakai kode hex. mulai_stabilo_dtk = detik stabilo mulai menyapu; samakan dengan detik kalimatnya mulai diucapkan di narasimu. redup = seberapa pudar teks lain sesudah distabilo (0 = tidak pudar). varian = gaya gerak: datar, miring-kiri, miring-kanan, lampu, angkat, atau semua (lihat BACA-DULU.md).",
+  "varian": "datar",
+  "latar": "#0F1012",
+  "stabilo": "#FFE14D",
+  "lebar_kartu": 1000,
+  "mulai_stabilo_dtk": 0.55,
+  "tahan_dtk": 1.2,
+  "dorong_akhir": 1.1,
+  "redup": 0.15,
+  "bunyi": true
+}
